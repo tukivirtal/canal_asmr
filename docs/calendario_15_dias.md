@@ -13,29 +13,32 @@ El Short del día 1 (16/12) se prepara el 15/12. Así siempre hay uno listo con 
 
 ## Calendario
 
-| Día | Fecha | Fruta 1 (abre) | Fruta 2 | Tipo | Qué se prueba / nota |
+Cada Short une **una fruta rara**, que abre el video y despierta curiosidad, con **una fruta conocida**. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta rara para el prompt están en `prompts/frutas_raras.md`.
+
+| Día | Fecha | Fruta rara (abre) | Fruta conocida | Tipo | Qué se prueba / nota |
 |---|---|---|---|---|---|
-| 1 | Mar 16/12 | Durazno | Kiwi | Base | Durazno: probado. Kiwi: nueva, buen interior (verde con semillas). |
-| 2 | Mié 17/12 | Manzana verde | Mango | Base | Dos frutas nuevas con jugo verde y dorado. |
-| 3 | Jue 18/12 | Frutilla | Palta | Base | Frutilla: ganadora histórica. Palta: interior con carozo. |
-| 4 | Vie 19/12 | Ciruela | Banana | Base | Banana: probada. Ciruela: color intenso para abrir. |
-| 5 | Sáb 20/12 | Manzana negra | Damasco | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
-| 6 | Dom 21/12 | Caqui | Kiwi | Base | |
-| 7 | Lun 22/12 | Durazno | Pitaya | Base | **Revisión semanal 1** (días 1 a 5). |
-| 8 | Mar 23/12 | Granada | Banana | Base | Granada: riesgo de semillas transparentes; si falla, cambiarla por manzana roja. |
-| 9 | Mié 24/12 | Manzana roja | Maracuyá | Base | Nochebuena: dejarlo programado el 23/12. |
-| 10 | Jue 25/12 | Mango | Ciruela | **Prueba 2** | **Jugo del color de la fruta** (naranja en el mango, ámbar en la ciruela) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
-| 11 | Vie 26/12 | Frutilla | Manzana verde | Base | |
-| 12 | Sáb 27/12 | Palta | Damasco | Base | |
-| 13 | Dom 28/12 | Kiwi | Manzana negra | Base | |
-| 14 | Lun 29/12 | Durazno | Banana | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Peach & Banana 🍑🍌`. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
+| 1 | Mar 16/12 | Durazno | Kiwi | Base | Publicado (`wauUVRg3-oc`): 914 vistas y +4 suscriptores en la primera hora. |
+| 2 | Mié 17/12 | Mango Miyazaki | Banana | Base | Mango rojo y morado, de los más caros del mundo. |
+| 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Blanca con semillas rojas. |
+| 4 | Vie 19/12 | Carambola | Durazno | Base | Corte a lo ancho: el interior es una estrella. |
+| 5 | Sáb 20/12 | Manzana negra (Black Diamond) | Damasco | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
+| 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
+| 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |
+| 8 | Mar 23/12 | Sandía negra Densuke (mini) | Banana | Base | Hay que pedirla en tamaño mini. |
+| 9 | Mié 24/12 | Mangostán | Durazno | Base | Nochebuena: dejarlo programado el 23/12. Mangostán es de riesgo medio-alto (redondo). |
+| 10 | Jue 25/12 | Mango Miyazaki | Damasco | **Prueba 2** | **Jugo del color de la fruta** (naranja intenso) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
+| 11 | Vie 26/12 | Melón Yubari King (mini) | Ciruela | Base | Melón japonés de lujo, en tamaño mini. |
+| 12 | Sáb 27/12 | Frutilla blanca (Pineberry) | Kiwi | Base | |
+| 13 | Dom 28/12 | Carambola | Banana | Base | |
+| 14 | Lun 29/12 | Pitahaya amarilla | Durazno | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Yellow Dragon Fruit & Peach`. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
 | 15 | Mar 30/12 | Mejor par de la quincena | | Base | Repetir las frutas del Short con más "se quedaron para mirar", con clips nuevos. |
 
 **Cierre de la quincena:** jueves 1/1, cuando el día 15 cumple 48 h.
 
 Reglas del calendario:
 
-- Si una fruta falla en sus dos variantes, se reemplaza por una probada (durazno, manzana negra, banana o frutilla). **No se cambia la receta.**
+- Si una fruta rara falla en sus dos variantes, se reemplaza por otra rara de bajo riesgo (Mango Miyazaki, Frutilla blanca, Pitahaya amarilla o Manzana negra). Si falla la conocida, por banana o kiwi, que salieron bien. **No se cambia la receta.**
+- El durazno tiende a mostrar un chorro desde arriba: si falla de nuevo el 19/12, se reemplaza por banana o kiwi en el resto del calendario.
 - Si falla el generador, se corrige el prompt **solo de esa fruta**. Los cambios a la plantilla se hacen al cierre de la quincena, no en el medio.
 
 ## Presupuesto
