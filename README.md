@@ -44,7 +44,7 @@ Hasta encontrar 1 o 2 formatos que el público elija, **nada corre solo**:
 - `make/`: los dos escenarios de Make sin claves, y `armar_blueprint.py` para completarlos antes de importarlos.
 - `prompts/`: la plantilla de prompt que funciona hoy (r10) y el prompt maestro del escenario diario (v2.4, **desactualizado**).
 - `scripts/`: herramientas de trabajo: enviar prompts a Kie y revisar clips.
-- `docs/`: la guía creativa y lo aprendido de las métricas.
+- `docs/`: la guía creativa, la receta del formato base y el calendario de 15 días.
 
 ## Costos de referencia
 
