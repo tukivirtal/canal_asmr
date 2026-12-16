@@ -13,23 +13,23 @@ El Short del día 1 (16/12) se prepara el 15/12. Así siempre hay uno listo con 
 
 ## Calendario
 
-Cada Short une **una fruta rara**, que abre el video y despierta curiosidad, con **una fruta conocida**. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta rara para el prompt están en `prompts/frutas_raras.md`.
+Cada Short une **una fruta rara**, que abre el video y despierta curiosidad, con **una fruta conocida** o, cuando conviene, con **otra fruta rara**. La banana queda fuera: en las dos pruebas se vio de juguete. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta rara para el prompt están en `prompts/frutas_raras.md`.
 
-| Día | Fecha | Fruta rara (abre) | Fruta conocida | Tipo | Qué se prueba / nota |
+| Día | Fecha | Fruta rara (abre) | Segunda fruta | Tipo | Qué se prueba / nota |
 |---|---|---|---|---|---|
 | 1 | Mar 16/12 | Durazno | Kiwi | Base | Publicado (`wauUVRg3-oc`): 914 vistas y +4 suscriptores en la primera hora. |
-| 2 | Mié 17/12 | Mango Miyazaki | Banana | Base | Mango rojo y morado, de los más caros del mundo. |
+| 2 | Mié 17/12 | Mango Miyazaki | Naranja | Base | Subido en privado (`BuljKMRS6Dc`). La banana se vio de juguete y se cambió por naranja con corte al medio, que salió muy real a la primera. |
 | 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Blanca con semillas rojas. |
 | 4 | Vie 19/12 | Carambola | Durazno | Base | Corte a lo ancho: el interior es una estrella. |
 | 5 | Sáb 20/12 | Manzana negra (Black Diamond) | Damasco | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
 | 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
 | 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |
-| 8 | Mar 23/12 | Sandía negra Densuke (mini) | Banana | Base | Hay que pedirla en tamaño mini. |
+| 8 | Mar 23/12 | Sandía negra Densuke (mini) | Manzana negra (Black Diamond) | Base | Dos frutas raras y negras. Hay que pedir la sandía en tamaño mini. |
 | 9 | Mié 24/12 | Mangostán | Durazno | Base | Nochebuena: dejarlo programado el 23/12. Mangostán es de riesgo medio-alto (redondo). |
 | 10 | Jue 25/12 | Mango Miyazaki | Damasco | **Prueba 2** | **Jugo del color de la fruta** (naranja intenso) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
 | 11 | Vie 26/12 | Melón Yubari King (mini) | Ciruela | Base | Melón japonés de lujo, en tamaño mini. |
 | 12 | Sáb 27/12 | Frutilla blanca (Pineberry) | Kiwi | Base | |
-| 13 | Dom 28/12 | Carambola | Banana | Base | |
+| 13 | Dom 28/12 | Carambola | Mango Miyazaki | Base | Dos frutas raras: estrella dorada y mango rojo. |
 | 14 | Lun 29/12 | Pitahaya amarilla | Durazno | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Yellow Dragon Fruit & Peach`. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
 | 15 | Mar 30/12 | Mejor par de la quincena | | Base | Repetir las frutas del Short con más "se quedaron para mirar", con clips nuevos. |
 
@@ -37,8 +37,8 @@ Cada Short une **una fruta rara**, que abre el video y despierta curiosidad, con
 
 Reglas del calendario:
 
-- Si una fruta rara falla en sus dos variantes, se reemplaza por otra rara de bajo riesgo (Mango Miyazaki, Frutilla blanca, Pitahaya amarilla o Manzana negra). Si falla la conocida, por banana o kiwi, que salieron bien. **No se cambia la receta.**
-- El durazno tiende a mostrar un chorro desde arriba: si falla de nuevo el 19/12, se reemplaza por banana o kiwi en el resto del calendario.
+- Si una fruta rara falla en sus dos variantes, se reemplaza por otra rara de bajo riesgo (Mango Miyazaki, Frutilla blanca, Pitahaya amarilla o Manzana negra). Si falla la segunda fruta, por naranja o kiwi, que salieron bien. **No se cambia la receta.**
+- El durazno tiende a mostrar un chorro desde arriba: si falla de nuevo el 19/12, se reemplaza por naranja o kiwi en el resto del calendario.
 - Si falla el generador, se corrige el prompt **solo de esa fruta**. Los cambios a la plantilla se hacen al cierre de la quincena, no en el medio.
 
 ## Presupuesto

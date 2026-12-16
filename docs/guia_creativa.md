@@ -19,7 +19,7 @@ Actualizada al 14/12. La misma guía vive en el data store de Make, en la fila `
 ## Firma visual (13/12)
 
 - Cristal **opaco y de color intenso**, tipo Murano, que sigue opaco durante todo el corte.
-- La fruta tiene que **parecer la fruta real** con una capa de cristal: se tiene que notar que es un durazno, una manzana o una banana.
+- La fruta tiene que **parecer la fruta real** con una capa de cristal: se tiene que notar que es un durazno, una manzana o una naranja.
 
 ## Recompensa (14/12)
 
@@ -36,10 +36,11 @@ Actualizada al 14/12. La misma guía vive en el data store de Make, en la fila `
 
 | Funcionaron con aspecto real | Evitar |
 |---|---|
-| Durazno, manzana negra (Black Diamond), banana (sale más corta, tipo banana bebé) | Frutas chicas y redondas (cereza, arándano): salen bolas de cristal transparentes |
+| Durazno, manzana negra (Black Diamond), kiwi, mango Miyazaki | Frutas chicas y redondas (cereza, arándano): salen bolas de cristal transparentes |
+| Naranja acostada y cortada al medio: muestra la rueda de gajos y se ve real (16/12) | Banana: sale de juguete o como una cápsula (16/12). No usarla más |
 | Pera y frutilla (el más visto, con las mitades a la vista y jugo de la propia fruta) | Cristal que se vuelve transparente al entrar el cuchillo (pera de prueba del 13/12) |
 | | Fruta que parece un jarrón (higo) |
-| | Cítricos: Veo los convierte en fruta real |
+| | Cítricos sin la plantilla r10: Veo los convertía en fruta real |
 
 Por ahora no repetir cereza ni pera; variar las frutas.
 
@@ -77,3 +78,5 @@ Cambia **una sola cosa por Short** y anota antes qué esperas que pase. Así cad
 | 13/12 | Glass Peach ASMR 🍑 What's Inside? | `CeQ6veRJuBU` | Arranque nuevo: 75 % se quedaron. Gota desde arriba. |
 | 13/12 | Cherry Made of Glass ✨ Crunchy ASMR Cut | `U2ToaCRsSeU` | La cereza no parece cereza. 55 % se quedaron. |
 | 14/12 | Glass Fruit ASMR \| Black Diamond Apple & Banana 🍎🍌 | `7hHVqEl2PHk` | Primera con firma opaca y final quieto. Subida en privado. |
+| 16/12 | Glass Fruit ASMR \| Peach & Kiwi 🍑🥝 | `wauUVRg3-oc` | Día 1. 914 vistas y +4 suscriptores en la primera hora. |
+| 17/12 | Glass Fruit ASMR \| Miyazaki Mango & Orange 🥭🍊 | `BuljKMRS6Dc` | Día 2. Primera naranja; reemplazó a una banana que se veía de juguete. |
