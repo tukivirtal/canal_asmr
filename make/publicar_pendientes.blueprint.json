@@ -10,7 +10,7 @@
      "mapper": {"url": "https://api.kie.ai/api/v1/veo/record-info", "method": "get",
                 "headers": [{"name": "Authorization", "value": "Bearer __KIE_API_KEY__"}],
                 "timeout": 40, "shareCookies": false, "parseResponse": true, "allowRedirects": true,
-                "queryParameters": [{"name": "taskId", "value": "{{3.key}}"}],
+                "queryParameters": [{"name": "taskId", "value": "{{ifempty(3.data.task1; 3.key)}}"}],
                 "stopOnHttpError": true, "requestCompressedContent": true},
      "module": "http:MakeRequest", "version": 4,
      "onerror": [{"id": 17, "mapper": {"count": 3, "retry": true, "interval": 15}, "module": "builtin:Break", "version": 1,

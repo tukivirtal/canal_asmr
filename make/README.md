@@ -9,7 +9,7 @@ Cuenta en la región us2, plan Free. Los dos escenarios usan el mismo data store
 `publicar_pendientes.blueprint.json`. Sin horario: se activa, se corre una vez y se apaga.
 
 1. Busca hasta 4 filas con `estado = pendiente`.
-2. Pregunta a Kie por la tarea de la fruta 1 (la clave de la fila) y por la de la fruta 2 (`task2`; si no hay, repite la 1).
+2. Pregunta a Kie por la tarea de la fruta 1 (`task1`; si está vacío, la clave de la fila) y por la de la fruta 2 (`task2`; si no hay, repite la 1).
 3. **Clips listos** (las dos tareas con `successFlag = 1`): llama al normalizador con `u1/t1` y `u2/t2`, sube el MP4 a YouTube en **privado** y marca la fila `publicado` con su `youtube_id`.
 4. **Algún clip falló** (`successFlag` mayor que 1): marca la fila `fallido`.
 5. Si un clip todavía se está generando (`successFlag = 0`), no hace nada y la fila sigue `pendiente`.
@@ -44,6 +44,7 @@ La clave de la fila es el `taskId` de Kie de la fruta 1.
 | `tags` | Etiquetas **separadas solo por coma, sin espacio**: `glass fruit asmr,black apple,...` |
 | `hashtags` | `#ASMR #GlassFruit ...` |
 | `fruta1`, `fruta2` | Nombres que el normalizador escribe en dorado (máximo 24 caracteres). |
+| `task1` | `taskId` de Kie de la fruta 1. Hace falta porque el conector de Make ahora genera la clave de cada fila nueva. |
 | `task2` | `taskId` de Kie de la fruta 2. Vacío = Short de un solo clip. |
 | `prompt`, `prompt2` | Prompts usados (sirven de historial). |
 | `video_url` | URLs de los clips de Kie, separadas por un espacio. Son temporales. |
