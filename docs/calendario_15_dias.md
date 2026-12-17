@@ -22,7 +22,7 @@ Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta con
 | 1 | Mar 16/12 | Durazno | Kiwi | Base | Publicado (`wauUVRg3-oc`): 914 vistas y +4 suscriptores en la primera hora. |
 | 2 | Mié 17/12 | Mango Miyazaki | Naranja | Base | Subido en privado (`BuljKMRS6Dc`). La banana se vio de juguete y se cambió por naranja con corte al medio, que salió muy real a la primera. |
 | 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Subido en privado (`acUEIKJbfdY`). La ciruela falló 3 veces (hilos desde arriba); salió la D. |
-| 4 | Vie 19/12 | Carambola | Naranja | Base | El durazno falló otra vez en sus dos variantes (chorro desde arriba) y se reemplazó por naranja. La carambola B arranca ya mostrando la estrella. |
+| 4 | Vie 19/12 | Carambola | Naranja | Base | Subido en privado (`5ep9FWpEfC8`). El durazno falló otra vez en sus dos variantes (chorro desde arriba) y se reemplazó por naranja. La carambola B arranca ya mostrando la estrella. |
 | 5 | Sáb 20/12 | Damasco | Manzana verde | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
 | 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
 | 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |

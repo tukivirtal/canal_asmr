@@ -87,3 +87,4 @@ Cambia **una sola cosa por Short** y anota antes qué esperas que pase. Así cad
 | 16/12 | Glass Fruit ASMR \| Peach & Kiwi 🍑🥝 | `wauUVRg3-oc` | Día 1. 914 vistas y +4 suscriptores en la primera hora. |
 | 17/12 | Glass Fruit ASMR \| Miyazaki Mango & Orange 🥭🍊 | `BuljKMRS6Dc` | Día 2. Primera naranja; reemplazó a una banana que se veía de juguete. |
 | 18/12 | Glass Fruit ASMR \| White Strawberry & Plum 🍓💜 | `acUEIKJbfdY` | Día 3. Escribir en el prompt "nada desde arriba" provocó hilos desde arriba: no nombrar el problema. |
+| 19/12 | Glass Fruit ASMR \| Star Fruit & Orange ⭐🍊 | `5ep9FWpEfC8` | Día 4. El durazno falló 5 de 6 veces con el prompt actual: sale del calendario. La naranja salió limpia 2 de 3. |
