@@ -22,17 +22,17 @@ Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta con
 | 1 | Mar 16/12 | Durazno | Kiwi | Base | Publicado (`wauUVRg3-oc`): 914 vistas y +4 suscriptores en la primera hora. |
 | 2 | Mié 17/12 | Mango Miyazaki | Naranja | Base | Subido en privado (`BuljKMRS6Dc`). La banana se vio de juguete y se cambió por naranja con corte al medio, que salió muy real a la primera. |
 | 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Subido en privado (`acUEIKJbfdY`). La ciruela falló 3 veces (hilos desde arriba); salió la D. |
-| 4 | Vie 19/12 | Carambola | Durazno | Base | Corte a lo ancho: el interior es una estrella. |
+| 4 | Vie 19/12 | Carambola | Naranja | Base | El durazno falló otra vez en sus dos variantes (chorro desde arriba) y se reemplazó por naranja. La carambola B arranca ya mostrando la estrella. |
 | 5 | Sáb 20/12 | Damasco | Manzana verde | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
 | 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
 | 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |
 | 8 | Mar 23/12 | Sandía mini rayada (verde, roja por dentro) | Sandía negra Densuke (mini) | Base | Abre la sandía que todos reconocen y sigue su versión negra y rara: el contraste es el gancho. |
-| 9 | Mié 24/12 | Durazno | Mangostán | Base | Nochebuena: dejarlo programado el 23/12. Mangostán va segundo: no se reconoce en 1 s. |
+| 9 | Mié 24/12 | Kiwi | Mangostán | Base | Nochebuena: dejarlo programado el 23/12. Mangostán va segundo: no se reconoce en 1 s. |
 | 10 | Jue 25/12 | Damasco | Mango Miyazaki | **Prueba 2** | **Jugo del color de la fruta** (naranja intenso) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
 | 11 | Vie 26/12 | Melón Yubari King (mini) | Ciruela | Base | Melón japonés de lujo, en tamaño mini. |
 | 12 | Sáb 27/12 | Pitahaya roja | Kiwi | Base | Rosa fuerte con escamas verdes; blanca con semillas negras por dentro. |
 | 13 | Dom 28/12 | Granada | Carambola | Base | Granada: cientos de granos rojos brillantes por dentro. Carambola: estrella dorada. |
-| 14 | Lun 29/12 | Mano de Buda | Durazno | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Buddha's Hand & Peach`. Mano de Buda: cítrico con forma de mano. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
+| 14 | Lun 29/12 | Mano de Buda | Naranja | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Buddha's Hand & Orange`. Mano de Buda: cítrico con forma de mano. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
 | 15 | Mar 30/12 | Mejor par de la quincena | | Base | Repetir las frutas del Short con más "se quedaron para mirar", con clips nuevos. |
 
 **Cierre de la quincena:** jueves 1/1, cuando el día 15 cumple 48 h.
