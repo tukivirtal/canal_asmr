@@ -32,6 +32,12 @@ Actualizada al 14/12. La misma guía vive en el data store de Make, en la fila `
   - cerrar con un final quieto: *"Then the juice settles into a still, glossy puddle around the two halves. All of the juice comes out of the fruit itself. In the final seconds nothing else moves..."*.
 - Al unir dos clips, el normalizador corta cada uno a 7 s, y eso también saca una gota tardía.
 
+## Regla del primer segundo (17/12)
+
+- La fruta que abre el video se tiene que **reconocer al instante** (durazno, frutilla, naranja, kiwi, carambola) o verse **claramente extraña** (frutilla blanca, kiwano).
+- Una fruta rara sin forma clara en el primer cuadro hace que la gente deslice antes de que pase algo. El Mango Miyazaki abrió como una bola roja: 34 % se quedaron a mirar contra 71 % del Durazno y Kiwi, con el mismo % reproducido (109 %). El contenido gustó; el arranque no se entendió.
+- Las frutas raras difíciles de reconocer (Miyazaki, Mangostán, Sandía negra, Manzana negra) van **segundas**, cuando el espectador ya se quedó.
+
 ## Qué frutas funcionan
 
 | Funcionaron con aspecto real | Evitar |

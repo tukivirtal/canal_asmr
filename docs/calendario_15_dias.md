@@ -13,20 +13,22 @@ El Short del día 1 (16/12) se prepara el 15/12. Así siempre hay uno listo con 
 
 ## Calendario
 
-Cada Short une **una fruta rara**, que abre el video y despierta curiosidad, con **una fruta conocida** o, cuando conviene, con **otra fruta rara**. La banana queda fuera: en las dos pruebas se vio de juguete. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta rara para el prompt están en `prompts/frutas_raras.md`.
+**Regla del primer segundo (17/12):** la fruta que abre el video se tiene que reconocer al instante, o verse claramente extraña. Si no, la gente desliza: el Mango Miyazaki abrió como una bola roja sin forma clara y solo el 34 % se quedó a mirar (el Durazno y Kiwi, 71 %), aunque los que se quedaron lo vieron entero. Las frutas raras que no se entienden a primera vista (Miyazaki, Mangostán, Sandía negra, Manzana negra) van **segundas**.
 
-| Día | Fecha | Fruta rara (abre) | Segunda fruta | Tipo | Qué se prueba / nota |
+Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta conocida** o, cuando conviene, con **otra fruta rara**. La banana queda fuera: en las dos pruebas se vio de juguete. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta rara para el prompt están en `prompts/frutas_raras.md`.
+
+| Día | Fecha | Abre (se reconoce en 1 s) | Segunda fruta | Tipo | Qué se prueba / nota |
 |---|---|---|---|---|---|
 | 1 | Mar 16/12 | Durazno | Kiwi | Base | Publicado (`wauUVRg3-oc`): 914 vistas y +4 suscriptores en la primera hora. |
 | 2 | Mié 17/12 | Mango Miyazaki | Naranja | Base | Subido en privado (`BuljKMRS6Dc`). La banana se vio de juguete y se cambió por naranja con corte al medio, que salió muy real a la primera. |
 | 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Subido en privado (`acUEIKJbfdY`). La ciruela falló 3 veces (hilos desde arriba); salió la D. |
 | 4 | Vie 19/12 | Carambola | Durazno | Base | Corte a lo ancho: el interior es una estrella. |
-| 5 | Sáb 20/12 | Manzana negra (Black Diamond) | Damasco | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
+| 5 | Sáb 20/12 | Damasco | Manzana negra (Black Diamond) | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
 | 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
 | 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |
-| 8 | Mar 23/12 | Sandía negra Densuke (mini) | Manzana negra (Black Diamond) | Base | Dos frutas raras y negras. Hay que pedir la sandía en tamaño mini. |
-| 9 | Mié 24/12 | Mangostán | Durazno | Base | Nochebuena: dejarlo programado el 23/12. Mangostán es de riesgo medio-alto (redondo). |
-| 10 | Jue 25/12 | Mango Miyazaki | Damasco | **Prueba 2** | **Jugo del color de la fruta** (naranja intenso) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
+| 8 | Mar 23/12 | Sandía mini rayada (verde, roja por dentro) | Sandía negra Densuke (mini) | Base | Abre la sandía que todos reconocen y sigue su versión negra y rara: el contraste es el gancho. |
+| 9 | Mié 24/12 | Durazno | Mangostán | Base | Nochebuena: dejarlo programado el 23/12. Mangostán va segundo: no se reconoce en 1 s. |
+| 10 | Jue 25/12 | Damasco | Mango Miyazaki | **Prueba 2** | **Jugo del color de la fruta** (naranja intenso) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
 | 11 | Vie 26/12 | Melón Yubari King (mini) | Ciruela | Base | Melón japonés de lujo, en tamaño mini. |
 | 12 | Sáb 27/12 | Frutilla blanca (Pineberry) | Kiwi | Base | |
 | 13 | Dom 28/12 | Carambola | Mango Miyazaki | Base | Dos frutas raras: estrella dorada y mango rojo. |
