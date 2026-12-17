@@ -14,6 +14,11 @@ La clave para que Veo reconozca una fruta rara es **describir su aspecto real co
 | Sandía negra Densuke | Medio | Black Watermelon 🍉 |
 | Melón Yubari King | Medio | Yubari King Melon 🍈 |
 | Mangostán | Medio-alto | Mangosteen ✨ |
+| Pitahaya roja | Bajo | Dragon Fruit 🐉 |
+| Granada | Medio | Pomegranate ❤️ |
+| Mano de Buda | Medio | Buddha's Hand ✋ |
+
+**Regla del primer segundo:** abre el video la fruta que se reconoce al instante o se ve claramente extraña. Miyazaki, Mangostán, Sandía negra y Manzana negra van segundas.
 
 ## Mango Miyazaki
 - **fruit:** `Miyazaki mango`
@@ -66,3 +71,37 @@ La clave para que Veo reconozca una fruta rara es **describir su aspecto real co
 - **cut:** `straight down through the middle, across the fruit between the stem end and the bottom end, splitting it crosswise into two round halves`
 - **inside:** `bright orange crystal flesh divided into neat wedge-shaped segments radiating from a pale center like a wheel, each segment full of tiny sparkling juice vesicles like sugar glass, with a thin white pith ring under the peel, not transparent`
 - Lleva al final la frase del durazno C: *"The only liquid in the whole scene is the juice seeping out of the two halves at board level; after the cut the clean, dry knife and the gloved hand leave the frame."*
+
+## Pitahaya roja (Dragon fruit)
+- **fruit:** `dragon fruit`
+- **look:** `a ripe red pitahaya lying on its side, oval with vivid hot-pink skin and soft curved green-tipped scales like flames`
+- **inside:** `snow-white crystal flesh with a fine sparkling grain like sugar glass, not transparent, speckled with hundreds of tiny glossy black glass seeds, inside a thin hot-pink rind`
+- **cut:** `straight down along its whole length, splitting it lengthwise`
+- **Dato:** crece en un cactus que florece solo de noche.
+
+## Granada
+- **fruit:** `pomegranate`
+- **look:** `a round ripe pomegranate with smooth glossy deep crimson-red skin and a short star-shaped crown on top`
+- **inside:** `hundreds of tightly packed glossy ruby-red crystal seeds like little jewels, separated by thin pale cream walls, not transparent`
+- **cut:** `straight down through the middle, splitting it in half`
+- **Dato:** una granada puede tener más de 600 semillas.
+
+## Mano de Buda (Buddha's hand)
+- **fruit:** `Buddha's hand citron`
+- **look:** `a bright lemon-yellow Buddha's hand citron lying on its side, with a dozen long finger-like segments spreading out from its base like an open hand, with a textured citrus peel`
+- **inside:** `solid pale ivory crystal pith with a fine sparkling grain like sugar glass, not transparent, with no pulp and no seeds`
+- **cut:** `straight down across the middle of the fingers, splitting it in half`
+- **Riesgo:** forma difícil; si falla en sus dos variantes, se reemplaza por pitahaya roja.
+- **Dato:** no tiene pulpa ni jugo; en Asia se usa como perfume y como ofrenda en los templos.
+
+## Manzana verde (segunda fruta)
+- **fruit:** `green apple`
+- **look:** `a round ripe Granny Smith apple sitting upright, with glossy bright green skin, faint pale freckles and a short brown stem with a small green leaf`
+- **inside:** `creamy pale-green crystal flesh with a fine sparkling grain like sugar glass, not transparent, with a small star of dark glass seeds at the center`
+- **cut:** `straight down through the middle, splitting it in half`
+
+## Sandía mini rayada (abre el día 8)
+- **fruit:** `watermelon`
+- **look:** `a small round watermelon the size of a large grapefruit, with glossy dark green rind and bold light green stripes`
+- **inside:** `bright red crystal flesh with a fine sparkling grain like sugar glass, not transparent, dotted with glossy black glass seeds, inside a thin pale green rind`
+- **cut:** `straight down through the middle, splitting it in half`

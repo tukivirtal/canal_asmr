@@ -15,7 +15,7 @@ El Short del día 1 (16/12) se prepara el 15/12. Así siempre hay uno listo con 
 
 **Regla del primer segundo (17/12):** la fruta que abre el video se tiene que reconocer al instante, o verse claramente extraña. Si no, la gente desliza: el Mango Miyazaki abrió como una bola roja sin forma clara y solo el 34 % se quedó a mirar (el Durazno y Kiwi, 71 %), aunque los que se quedaron lo vieron entero. Las frutas raras que no se entienden a primera vista (Miyazaki, Mangostán, Sandía negra, Manzana negra) van **segundas**. La manzana negra ya salió el 14/12: no se repite en esta quincena.
 
-Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta conocida** o, cuando conviene, con **otra fruta rara**. La banana queda fuera: en las dos pruebas se vio de juguete. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta rara para el prompt están en `prompts/frutas_raras.md`.
+Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta conocida** o, cuando conviene, con **otra fruta rara**. La banana queda fuera: en las dos pruebas se vio de juguete. Así el canal se diferencia de los muchos que muestran frutilla, manzana y naranja. Las descripciones en inglés de cada fruta para el prompt están en `prompts/frutas_raras.md`. **Dato educativo:** cada fruta rara lleva un dato curioso en el comentario fijado y una línea en la descripción, nunca texto encima del video.
 
 | Día | Fecha | Abre (se reconoce en 1 s) | Segunda fruta | Tipo | Qué se prueba / nota |
 |---|---|---|---|---|---|
@@ -30,9 +30,9 @@ Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta con
 | 9 | Mié 24/12 | Durazno | Mangostán | Base | Nochebuena: dejarlo programado el 23/12. Mangostán va segundo: no se reconoce en 1 s. |
 | 10 | Jue 25/12 | Damasco | Mango Miyazaki | **Prueba 2** | **Jugo del color de la fruta** (naranja intenso) en vez de dorado. Nunca rojo. Hipótesis: sube el % reproducido. |
 | 11 | Vie 26/12 | Melón Yubari King (mini) | Ciruela | Base | Melón japonés de lujo, en tamaño mini. |
-| 12 | Sáb 27/12 | Frutilla blanca (Pineberry) | Kiwi | Base | |
-| 13 | Dom 28/12 | Carambola | Mango Miyazaki | Base | Dos frutas raras: estrella dorada y mango rojo. |
-| 14 | Lun 29/12 | Pitahaya amarilla | Durazno | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Yellow Dragon Fruit & Peach`. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
+| 12 | Sáb 27/12 | Pitahaya roja | Kiwi | Base | Rosa fuerte con escamas verdes; blanca con semillas negras por dentro. |
+| 13 | Dom 28/12 | Granada | Carambola | Base | Granada: cientos de granos rojos brillantes por dentro. Carambola: estrella dorada. |
+| 14 | Lun 29/12 | Mano de Buda | Durazno | **Prueba 3** | **Nombre de serie en el título:** `Glass Fruit Lab #14 \| Buddha's Hand & Peach`. Mano de Buda: cítrico con forma de mano. Hipótesis: suben los suscriptores cada 1.000 vistas. **Revisión semanal 2.** |
 | 15 | Mar 30/12 | Mejor par de la quincena | | Base | Repetir las frutas del Short con más "se quedaron para mirar", con clips nuevos. |
 
 **Cierre de la quincena:** jueves 1/1, cuando el día 15 cumple 48 h.
