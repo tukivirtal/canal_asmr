@@ -7,7 +7,8 @@ Son **12 días base**, donde solo cambian las frutas, y **3 días de prueba**, d
 
 1. **Mañana:** encargar los 4 clips del Short de mañana (2 frutas × variantes A y B), revisarlos, armar el Short y aprobarlo.
 2. Subirlo en privado con Make y **programarlo en Studio para mañana a las 19:00**.
-3. **Revisión de 48 h:** anotar los números del Short publicado hace 2 días en la tabla de resultados.
+3. **Revisión de 3 h:** si el Short no se acerca a las 1.000 vistas a las 3 horas de publicado, no pasó la prueba de YouTube. Meta: 65–70 % en "se quedaron para mirar".
+4. **Revisión de 48 h:** anotar los números del Short publicado hace 2 días en la tabla de resultados.
 
 El Short del día 1 (16/12) se prepara el 15/12. Así siempre hay uno listo con un día de margen.
 
@@ -23,7 +24,7 @@ Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta con
 | 2 | Mié 17/12 | Mango Miyazaki | Naranja | Base | Subido en privado (`BuljKMRS6Dc`). La banana se vio de juguete y se cambió por naranja con corte al medio, que salió muy real a la primera. |
 | 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Subido en privado (`acUEIKJbfdY`). La ciruela falló 3 veces (hilos desde arriba); salió la D. |
 | 4 | Vie 19/12 | Carambola | Naranja | Base | Subido en privado (`5ep9FWpEfC8`). El durazno falló otra vez en sus dos variantes (chorro desde arriba) y se reemplazó por naranja. La carambola B arranca ya mostrando la estrella. |
-| 5 | Sáb 20/12 | Damasco | Manzana verde | **Prueba 1** | **Arranque más cerca:** la fruta llena el cuadro en el primer segundo. Hipótesis: sube "se quedaron para mirar". |
+| 5 | Sáb 20/12 | Manzana verde | Damasco | **Prueba 1** | **Corte ya empezado:** en el primer cuadro el cuchillo ya está hundido un cuarto en la fruta y el cristal se raja. Hipótesis: sube "se quedaron para mirar". Subido `7YINw35YbBU` (manzana B + damasco A; la manzana abre porque el damasco gotea del cuchillo medio segundo). |
 | 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
 | 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |
 | 8 | Mar 23/12 | Sandía mini rayada (verde, roja por dentro) | Sandía negra Densuke (mini) | Base | Abre la sandía que todos reconocen y sigue su versión negra y rara: el contraste es el gancho. |
