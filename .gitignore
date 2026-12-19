@@ -1,0 +1,13 @@
+# Videos y salidas de trabajo
+*.mp4
+*.jpg
+salida/
+
+# Blueprints completados con claves: nunca subirlos
+*.listo.json
+.env
+
+# Python
+__pycache__/
+venv/
+.vercel/
