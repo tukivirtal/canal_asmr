@@ -25,7 +25,7 @@ Cada Short une **una fruta rara**, que despierta curiosidad, con **una fruta con
 | 3 | Jue 18/12 | Frutilla blanca (Pineberry) | Ciruela | Base | Subido en privado (`acUEIKJbfdY`). La ciruela falló 3 veces (hilos desde arriba); salió la D. |
 | 4 | Vie 19/12 | Carambola | Naranja | Base | Subido en privado (`5ep9FWpEfC8`). El durazno falló otra vez en sus dos variantes (chorro desde arriba) y se reemplazó por naranja. La carambola B arranca ya mostrando la estrella. |
 | 5 | Sáb 20/12 | Manzana verde | Damasco | **Prueba 1** | **Corte ya empezado:** en el primer cuadro el cuchillo ya está hundido un cuarto en la fruta y el cristal se raja. Hipótesis: sube "se quedaron para mirar". Subido `7YINw35YbBU` (manzana B + damasco A; la manzana abre porque el damasco gotea del cuchillo medio segundo). |
-| 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | |
+| 6 | Dom 21/12 | Pitahaya amarilla | Kiwi | Base | Subido `Ada4d13DFdY` (pitahaya A + kiwi A, una sola variante, limpias al primer intento). |
 | 7 | Lun 22/12 | Kiwano | Palta | Base | **Revisión semanal 1** (días 1 a 5). |
 | 8 | Mar 23/12 | Sandía mini rayada (verde, roja por dentro) | Sandía negra Densuke (mini) | Base | Abre la sandía que todos reconocen y sigue su versión negra y rara: el contraste es el gancho. |
 | 9 | Mié 24/12 | Kiwi | Mangostán | Base | Nochebuena: dejarlo programado el 23/12. Mangostán va segundo: no se reconoce en 1 s. |
