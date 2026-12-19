@@ -88,3 +88,10 @@ Cambia **una sola cosa por Short** y anota antes qué esperas que pase. Así cad
 | 17/12 | Glass Fruit ASMR \| Miyazaki Mango & Orange 🥭🍊 | `BuljKMRS6Dc` | Día 2. Primera naranja; reemplazó a una banana que se veía de juguete. |
 | 18/12 | Glass Fruit ASMR \| White Strawberry & Plum 🍓💜 | `acUEIKJbfdY` | Día 3. Escribir en el prompt "nada desde arriba" provocó hilos desde arriba: no nombrar el problema. |
 | 19/12 | Glass Fruit ASMR \| Star Fruit & Orange ⭐🍊 | `5ep9FWpEfC8` | Día 4. El durazno falló 5 de 6 veces con el prompt actual: sale del calendario. La naranja salió limpia 2 de 3. |
+
+## Prueba imagen → video (19/12, durazno)
+- Imagen inicial hecha en Higgsfield (Nano Banana, 9:16), marca recortada, alojada en el proyecto Vercel `asmr-inicio` y pasada a Veo 3 Lite en Kie con `imageUrls`.
+- **El arranque sale perfecto:** fruta reconocible, cristal opaco, cuchillo ya hundido. Resuelve el primer segundo.
+- **El interior sale como fruta real**, no cristal: la imagen solo muestra la cáscara.
+- **El durazno sigue goteando desde arriba** (3 de 3 clips: A, B y C). Pedir que la mano apoye el cuchillo en la tabla (C) lo empeoró: un hilo desde arriba durante 3 s. Con el durazno el sesgo de Veo es fuerte (8 de 9 fallos en total). **Durazno descartado** hasta nuevo aviso, también con imagen inicial.
+- Próximo uso del método: frutas difíciles de reconocer (mangostán, sandía negra), no frutas que gotean.
